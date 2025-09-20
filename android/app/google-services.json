@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "922428806421",
+    "project_id": "twitterclone-63e77",
+    "storage_bucket": "twitterclone-63e77.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:922428806421:android:1f8689712635a9aa8dc51c",
+        "android_client_info": {
+          "package_name": "com.example.twitter_clone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhQd2hqCcb3j14P1OwR_VtZ0suKqH2ffs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
